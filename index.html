@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta
+      name="description"
+      content="项目日记，记录小项目、实验和技术笔记。"
+    >
+    <title>项目日记</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+    <div class="ambient-sky" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="主导航">
+        <a class="brand" href="#top" aria-label="返回项目日记首页">
+          <span class="brand-mark" aria-hidden="true">日</span>
+          <span class="brand-text">项目日记</span>
+        </a>
+        <div class="nav-links">
+          <a href="#recent">最近</a>
+          <a href="#projects">项目</a>
+          <a href="#about">关于</a>
+          <a href="#contact">联系</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero section-shell" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="hand-note">写给以后翻看的小站</p>
+          <h1 id="hero-title">
+            <span class="title-line title-line-top">把小想法</span>
+            <span class="title-line title-line-bottom">
+              <span>慢慢</span>
+              <em>做出来</em>
+            </span>
+          </h1>
+          <p class="hero-text">
+            这里放项目、实验和技术笔记。不是正式展厅，更像一张不断被贴满的天空工作桌。
+          </p>
+          <div class="hero-actions" aria-label="主页操作">
+            <a class="button primary magnet" href="#recent">看今天写了什么</a>
+            <a class="button secondary magnet" href="#projects">翻项目墙</a>
+          </div>
+        </div>
+
+        <div class="hero-board reveal" data-playground>
+          <div class="board-orbit" aria-hidden="true">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>IDEA</span>
+          </div>
+          <figure class="hero-photo">
+            <img
+              src="assets/hero-sky-desk.png"
+              alt="窗边书桌、天空、笔记本和电脑组成的项目日记插图"
+              width="627"
+              height="627"
+            >
+          </figure>
+          <div class="status-card" aria-live="polite">
+            <span>今天在</span>
+            <strong data-status-word>整理入口</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="recent" class="section-shell section-block recent-section" aria-labelledby="recent-title">
+        <div class="section-kicker reveal">
+          <span>RECENT</span>
+          <h2 id="recent-title">最近这几页</h2>
+          <p>我想让记录更像过程，不像总结。先把做过的、卡住的、想试的都留在一张桌面上。</p>
+        </div>
+        <div class="diary-lane reveal" aria-label="最近项目记录">
+          <article class="diary-note note-wide">
+            <span class="note-tag">整理</span>
+            <h3>先把入口搭出来</h3>
+            <p>页面先能打开，项目先能被看见，真实内容再一点点换上来。</p>
+          </article>
+          <article class="diary-note note-slim">
+            <span class="note-tag">记录</span>
+            <h3>留下学习痕迹</h3>
+            <p>笔记不求完整，能帮未来的自己想起来就够。</p>
+          </article>
+          <article class="diary-note note-soft">
+            <span class="note-tag">实验</span>
+            <h3>试一点新交互</h3>
+            <p>小工具和页面想法先放这里，成熟了再单独展开。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section-shell section-block projects-section" aria-labelledby="projects-title">
+        <div class="section-kicker reveal">
+          <span>MAKING</span>
+          <h2 id="projects-title">还在路上的小项目</h2>
+          <p>这些先是占位卡片，之后把标题、描述、图片和链接换成真实作品。</p>
+        </div>
+        <div id="project-grid" class="project-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="section-shell section-block practice-section" aria-labelledby="practice-title">
+        <div class="practice-head reveal">
+          <p class="hand-note">最近在练习</p>
+          <h2 id="practice-title">把页面做得更像自己</h2>
+        </div>
+        <div class="practice-stack reveal" aria-label="练习方向">
+          <article>
+            <span>BUILD</span>
+            <h3>前端实现</h3>
+            <p>稳定、响应式清晰、交互有反馈，不靠复杂框架撑场面。</p>
+          </article>
+          <article>
+            <span>TELL</span>
+            <h3>产品表达</h3>
+            <p>讲清楚项目为什么存在，不靠空话把页面填满。</p>
+          </article>
+          <article>
+            <span>KEEP</span>
+            <h3>长期维护</h3>
+            <p>内容能替换，结构不沉重，之后继续加也不难。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section-shell section-block about-section" aria-labelledby="about-title">
+        <div class="about-type reveal">
+          <span class="giant-word" aria-hidden="true">DIARY</span>
+          <p class="hand-note">关于这本日记</p>
+          <h2 id="about-title">它先是一个小入口。</h2>
+        </div>
+        <div class="about-copy reveal">
+          <p>
+            我想把零散的小项目、页面实验和学习笔记放在同一个地方。
+            它不用复杂框架，打开就能看，改起来也轻。
+          </p>
+          <p>
+            项目内容在 <code>script.js</code> 的 <code>projects</code> 数组里。
+            改标题、描述、标签、状态、链接和图片，就能换成真实内容。
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" class="section-shell contact-section reveal" aria-labelledby="contact-title">
+        <div>
+          <span class="contact-label">SIGNAL</span>
+          <h2 id="contact-title">想看我接着做什么？</h2>
+          <p>这里以后可以换成你的邮箱、GitHub 或社交主页。先留一个最简单的邮件入口。</p>
+        </div>
+        <a class="button primary magnet" href="mailto:hello@example.com">写邮件</a>
+      </section>
+    </main>
+
+    <footer class="footer section-shell">
+      <p>项目日记</p>
+      <p>慢慢更新中</p>
+    </footer>
+  </body>
+</html>
